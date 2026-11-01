@@ -1,0 +1,31 @@
+# Non-CUDA-extension dependencies for the official TRELLIS 1 setup.
+# PyTorch/torchvision are installed separately from the official cu118 index.
+# Keep the backbone versions fixed while resolving optional tools.
+torch==2.4.0
+torchvision==0.19.0
+numpy==1.26.4
+pillow
+imageio
+imageio-ffmpeg
+tqdm
+easydict
+opencv-python-headless
+scipy
+ninja
+rembg==2.0.61
+onnxruntime
+trimesh
+open3d
+xatlas
+pyvista
+pymeshfix
+igraph
+transformers==4.46.3
+huggingface-hub<1
+plyfile
+safetensors
+tensorboard
+pandas
+lpips
+gradio==4.44.1
+gradio_litmodel3d==0.0.1
